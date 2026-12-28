@@ -1,0 +1,21 @@
+{
+  "name": "task-progress",
+  "displayName": "Task Progress (任务进度条)",
+  "description": "在运行任务时实时显示进度条、步骤清单、当前执行状态与耗时统计，通过生命周期 Hook 自动追踪并在侧边栏可视化展示。",
+  "version": "1.0.0",
+  "author": {
+    "name": "LesMeilleurs",
+    "url": "https://github.com/LesMeilleurs"
+  },
+  "homepage": "https://github.com/LesMeilleurs/antigravity-task-progress",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LesMeilleurs/antigravity-task-progress"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开任务进度条面板查看当前任务进度",
+    "开始一个多步骤任务并实时更新进度条",
+    "查看最近完成的任务历史与耗时统计"
+  ]
+}
